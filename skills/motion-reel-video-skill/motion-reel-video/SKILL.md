@@ -23,11 +23,28 @@ Teasers and podcast reels are made this way too.
    frame rendering also proven). No paid provider, no $20 plan needed:
    Muse already sits in the folder, installs, fixes and renders itself.
 
+## Mastered skill: remotion-motion-graphics (2026-12-15)
+
+Abdul ordered the upstream skill mastered (Tech With Rahat reel
+facebook.com/reel/1157198553562467; source haidrrrry/claude-remotion-skill,
+MIT). Full working notes: `references/remotion-motion-graphics-mastery.md`
+— read it before building. The 10 rules in short: never linear motion
+(spring entrances, clamped); entrances animate opacity+rise+scale;
+stagger everything (words 3f, cards 4–5f, blocks 6f); exits faster than
+entrances; five layers every scene (mesh → assets → type → grade →
+grain+vignette); Ken Burns on every still; idle elements breathe;
+timing from fps; one theme object; render→extract→LOOK→fix→re-render.
+Design: one hero colour per frame (Abdul: gold), hook movement in first
+15 frames, hit→hold→build beats, payoff before calm CTA, safe zone
+middle 75%, SFX 2–3 frames before hits, −14 LUFS delivery, pre-delivery
+checklist in the reference file — run it every time.
+
 ## House style (proven 2026-12-15)
 
 - Vertical 720×1280 (1080×1920 when quality matters), 24–30 fps.
 - Big bold Bengali typography (Noto Sans Bengali Black/Bold, raqm shaping),
-  2–3 lines per scene, one accent colour per scene (gold/teal/blue).
+  2–3 lines per scene, ONE hero colour (gold) on at most one element
+  per frame.
 - Scene images (generated or Abdul's own) with slow Ken Burns zoom/pan and a
   dark overlay so text stays readable; or a moving colour-mesh background
   with vignette. Five layers: background → assets → type → grade → vignette.
