@@ -59,6 +59,30 @@ checklist in the reference file — run it every time.
 - Teaser length ~30 s for Instagram/Reels unless Abdul says otherwise;
   full podcast video carries the whole episode audio.
 
+## Sync rule — speech, background and text must match (Abdul, 2026-12-15)
+
+Abdul's correction after the first teasers: the video was fine, but the
+spoken words, the background and the on-screen text did not match each
+other. From now on, without being told each time:
+
+- **Timing comes from the audio, never from a fixed scene grid.** Split
+  the episode script into sentences/beats and get their real timestamps
+  (silence detection on the audio, or word timestamps when available).
+  A scene starts when its sentence starts.
+- **Background matches what is being said.** Each beat gets a scene
+  image of that beat's topic (dream list → list/gift box, flipbook →
+  flipbook, money goal → sunrise/city, night reminder → night/phone).
+  No generic pretty background under unrelated speech.
+- **Text matches what is being said.** Headline = the beat's key words;
+  burned-in captions show the actual spoken words, 2–4 words per page,
+  active word in gold, around 65% height. Numbers count up exactly when
+  the number is spoken.
+- **Quality is Muse's job, unprompted.** Abdul will not say "make it
+  beautiful" each time; the skills are installed, so apply the full
+  mastery checklist every render and fix mismatches before publishing.
+- **No demos unless asked.** Abdul said no more demo/showcase videos;
+  just make the real video properly and publish on schedule.
+
 ## Workflow
 
 1. Confirm topic/episode, duration, platform in one short list if unclear;

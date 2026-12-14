@@ -30,3 +30,14 @@ Ken Burns zoom and dark overlay, spring/eased staggered text entrances
 bars for podcast teasers, end card with the owner's profile picture.
 
 Bengali version: [README.bn.md](README.bn.md)
+
+## Update 2026-12-15 (v3) — sync rule
+
+Earlier versions were incomplete: speech, background and on-screen text
+could drift apart. Now mandatory: scene timing comes from the real
+audio/script sentence timestamps; each background shows that beat's
+topic; headline and burned-in captions are the actual spoken words
+(active word gold); numbers count up when spoken. Full mastered rules
+(10 motion rules, design checklist, SFX, -14 LUFS) are in
+`motion-reel-video/references/remotion-motion-graphics-mastery.md`.
+Quality is the agent's job unprompted; no demo videos unless asked.
