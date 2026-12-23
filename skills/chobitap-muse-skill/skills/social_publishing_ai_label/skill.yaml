@@ -1,0 +1,24 @@
+name: social_publishing_ai_label
+title: Social publishing AI label
+description: Select the AI content label at upload on every AI made social post and verify label and music on the published post, amending Social Publishing.
+category: Communication
+include_in_prompt: true
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - d7b2cc5a-fe55-4c6c-9ad0-4d8fa3d88358
+  - f46923cc-ba91-485a-a453-950843558453
+  - 02d37a36-3349-4c09-aa72-3ab4c0403c6c
+  - de4504cb-427d-41bc-a356-1b774629716b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 30 days, every AI made social post is published with the platform AI content label selected at upload and the exact approved music attached, verified on the published post at each destination, with any route that cannot set the label or music named before posting instead of after.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-22 the user found that every AI made video uploaded to his Facebook profile, Page and Instagram had no AI content label selected, said it must be fixed on the existing posts and remembered always, and the same day a portfolio reel was posted without the music he had repeatedly asked for and had to be deleted and reposted. The shipped Social Publishing skill covers paid partnership labels and reading the post back, but never AI disclosure or verifying attached music, and the connectors used cannot set the label. This amendment adds the label at upload, the route check before posting and the read back of label and music.'
+  review_after: 2027-01-21T16:08:00Z
+  reviewed_at: 2026-12-22T16:08:00Z
